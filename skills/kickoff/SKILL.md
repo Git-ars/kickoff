@@ -7,8 +7,6 @@ description: Processus de démarrage d'un nouveau projet, du cadrage à la réal
 
 Suis les étapes dans l'ordre. À la fin de chacune, résume ce qui a été décidé et attends l'accord de l'utilisateur avant de passer à la suivante. N'écris aucun code avant l'étape 6.
 
-Ce processus est prioritaire sur les autres skills de cadrage ou de planification (`brainstorming`, `grill-me`, `writing-plans`, etc.). Tu peux t'en servir à l'intérieur d'une étape, sans reposer des questions déjà réglées.
-
 ## Avant de commencer : le CLAUDE.md du projet
 
 Les règles permanentes sont dans [modele-CLAUDE.md](modele-CLAUDE.md), à côté de ce fichier.
