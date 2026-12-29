@@ -1,6 +1,6 @@
 ---
-name: nouveau-projet
-description: Processus de démarrage d'un nouveau projet, du cadrage à la réalisation. À utiliser quand l'utilisateur tape /nouveau-projet, demande de démarrer un nouveau projet, ou veut reprendre un démarrage en cours. Ne pas utiliser pour une simple modification dans un projet déjà lancé.
+name: kickoff
+description: Processus de démarrage d'un nouveau projet, du cadrage à la réalisation. À utiliser quand l'utilisateur tape /kickoff, demande de démarrer un nouveau projet, ou veut reprendre un démarrage en cours. Ne pas utiliser pour une simple modification dans un projet déjà lancé.
 ---
 
 # Démarrer un nouveau projet
