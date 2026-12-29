@@ -9,15 +9,19 @@
 
 ## Tenir deux documents à jour
 
-- `docs/OBJECTIF.md` : le but du projet, à qui il s'adresse, les fonctionnalités, les contraintes et les décisions importantes avec leur raison.
-- `docs/ARCHITECTURE.md` : la documentation technique complète. Une personne qui ne lit que ce fichier doit pouvoir comprendre le code et travailler dessus. Il contient :
+- `docs/PROJET.md` : le but du projet et son suivi. Il contient :
+  - le but et les personnes à qui le projet s'adresse ;
+  - les fonctionnalités et les contraintes ;
+  - les décisions importantes et leur raison ;
+  - les limites connues ;
+  - la marche à suivre pour les modifications courantes ;
+  - le plan et l'avancement des tâches.
+- `docs/ARCHITECTURE.md` : la documentation technique complète du code, et uniquement cela : rien sur l'avancement du projet. Une personne qui ne lit que ce fichier doit pouvoir comprendre le code et travailler dessus. Il contient :
   - l'installation, le lancement et les tests ;
   - l'organisation des dossiers et le rôle des fichiers importants ;
   - les composants, leurs échanges et le trajet des données ;
   - les choix techniques et leur raison ;
-  - les dépendances, la configuration et les limites connues ;
-  - la marche à suivre pour les modifications courantes ;
-  - le plan et l'avancement des tâches.
+  - les dépendances et la configuration.
 
 Lis ces documents avant de travailler sur le projet. Une tâche n'est terminée que lorsqu'ils correspondent à l'état réel du code. N'y mets jamais de mot de passe ni de clé d'API.
 

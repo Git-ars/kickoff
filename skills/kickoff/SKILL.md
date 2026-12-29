@@ -16,7 +16,7 @@ Les règles permanentes sont dans [modele-CLAUDE.md](modele-CLAUDE.md), à côt�
 
 Lancer ce skill ou demander l'installation du repo vaut accord pour cette copie. Applique ces règles dès maintenant.
 
-Si `docs/OBJECTIF.md` existe déjà, lis-le : le démarrage a peut-être été interrompu. Propose de reprendre à la bonne étape.
+Si `docs/PROJET.md` existe déjà, lis-le : le démarrage a peut-être été interrompu. Propose de reprendre à la bonne étape.
 
 ## Étape 1 : cadrer le projet
 
@@ -32,7 +32,7 @@ Questionne l'utilisateur, par petits groupes de questions, jusqu'à ce que ces p
 
 Si une réponse est vague ou en contredit une autre, creuse. Si l'utilisateur ne sait pas, recommande une option et explique pourquoi.
 
-**Résultat :** `docs/OBJECTIF.md`, validé par l'utilisateur.
+**Résultat :** `docs/PROJET.md`, validé par l'utilisateur.
 
 ## Étape 2 : étudier l'existant
 
@@ -56,7 +56,7 @@ Pour chaque faille, indique sa gravité, pourquoi elle est réelle, et une solut
 
 **N'invente jamais de solution.** Si une faille n'en a pas, ou si tu n'es pas sûr que la solution fonctionne, écris-le clairement. Si une faille bloquante reste sans solution, demande à l'utilisateur s'il veut **continuer, adapter ou abandonner**.
 
-Mets à jour `docs/OBJECTIF.md` avec les décisions prises.
+Mets à jour `docs/PROJET.md` avec les décisions prises.
 
 ## Étape 4 : réunir les compétences
 
@@ -71,7 +71,7 @@ Mets à jour `docs/OBJECTIF.md` avec les décisions prises.
 
 Propose une architecture technique, en expliquant les choix importants, puis un découpage en tâches courtes. Chaque tâche indique ce qu'elle produit et comment vérifier qu'elle fonctionne. Commence par une première version simple et utilisable.
 
-**Résultat :** `docs/ARCHITECTURE.md`, avec l'architecture prévue et le plan, validé par l'utilisateur.
+**Résultat :** l'architecture prévue dans `docs/ARCHITECTURE.md` et le plan dans `docs/PROJET.md`, validés par l'utilisateur.
 
 ## Étape 6 : réaliser le projet
 
@@ -80,5 +80,5 @@ Pour chaque tâche du plan :
 1. annonce ce que tu vas faire et demande l'accord de l'utilisateur ;
 2. réalise la tâche, sans en dépasser le périmètre ;
 3. vérifie que le résultat fonctionne, et dis honnêtement ce qui échoue ou n'a pas été testé ;
-4. mets à jour les documents concernés ;
+4. mets à jour l'avancement dans `docs/PROJET.md` et, si le code a changé, `docs/ARCHITECTURE.md` ;
 5. résume le résultat et propose la tâche suivante.
